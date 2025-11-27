@@ -1,0 +1,3 @@
+language: python
+dist: xenial
+script: ls /opt/python/  # hiubdn
